@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="600"
+   height="315"
+   viewBox="0 0 600 315"
+   version="2.0"
+   id="svg1"
+   inkscape:version="1.5-dev (5ebced10d5, 2026-11-26)"
+   sodipodi:docname="attrezzoteca.scambi.org-og_image.svg"
+   standalone="no"
+   inkscape:export-filename="../dev/apposto.scambi.org/apposto.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#000000"
+     bordercolor="#eeeeeeff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="false"
+     inkscape:deskcolor="#505050ff"
+     inkscape:document-units="px"
+     inkscape:zoom="2.4152018"
+     inkscape:cx="275.96037"
+     inkscape:cy="120.2798"
+     inkscape:window-width="2560"
+     inkscape:window-height="1440"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <rect
+       x="27.760117"
+       y="31.07954"
+       width="1975.7552"
+       height="554.70267"
+       id="rect2" />
+    <rect
+       x="27.759766"
+       y="394.34664"
+       width="1994.471"
+       height="1224.8769"
+       id="rect3" />
+    <rect
+       x="27.760117"
+       y="31.07954"
+       width="1975.7552"
+       height="554.70267"
+       id="rect2-3" />
+    <rect
+       x="27.759766"
+       y="394.34664"
+       width="1994.471"
+       height="1224.8769"
+       id="rect3-9" />
+    <rect
+       x="27.760117"
+       y="31.07954"
+       width="1975.7552"
+       height="554.70267"
+       id="rect2-3-5" />
+    <rect
+       x="27.759766"
+       y="394.34664"
+       width="1997.0153"
+       height="158.87416"
+       id="rect3-9-2" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#ffe680;stroke-width:0;stroke-linecap:round;paint-order:stroke fill markers"
+       id="rect1"
+       width="600"
+       height="315"
+       x="0"
+       y="0" />
+    <text
+       xml:space="preserve"
+       x="58.331653"
+       y="1993.7116"
+       id="text6"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:110px;line-height:1.15;font-family:Garabosse;-inkscape-font-specification:'Garabosse Bold';text-align:center;text-decoration-color:#000000;letter-spacing:0px;word-spacing:0px;direction:ltr;text-anchor:middle;white-space:pre;fill:#000000;stroke-width:0;stroke-linecap:round;paint-order:stroke fill markers"><tspan
+         sodipodi:role="line"
+         id="tspan6"
+         x="58.331653"
+         y="2079.8783" /></text>
+    <text
+       xml:space="preserve"
+       x="299.99999"
+       y="156.85386"
+       id="text1"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:100px;line-height:1.15;font-family:Q-Sci;-inkscape-font-specification:'Q-Sci Bold';text-align:center;text-decoration-color:#000000;letter-spacing:0px;word-spacing:0px;direction:ltr;text-anchor:middle;white-space:pre;fill:#800000;fill-opacity:1;stroke-width:0;stroke-linecap:round;paint-order:stroke fill markers"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         x="300"
+         y="156.85386"
+         style="font-size:100px;fill:#800000;fill-opacity:1">APPOSTO</tspan></text>
+    <text
+       xml:space="preserve"
+       x="300"
+       y="197.75835"
+       id="text2"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:28px;line-height:1.15;font-family:Q-Sci;-inkscape-font-specification:'Q-Sci Bold';text-align:center;text-decoration-color:#000000;letter-spacing:0px;word-spacing:0px;direction:ltr;text-anchor:middle;white-space:pre;fill:#800000;fill-opacity:1;stroke-width:0;stroke-linecap:round;paint-order:stroke fill markers"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         x="300"
+         y="197.75835"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:28px;font-family:Garabosse;-inkscape-font-specification:'Garabosse Bold'">Attrezzoteca Partecipativa alla Pigna</tspan><tspan
+         sodipodi:role="line"
+         x="300.00001"
+         y="235.17765"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:28px;font-family:Garabosse;-inkscape-font-specification:'Garabosse Bold'"
+         id="tspan3">per Oggetti Scambiati nel Territorio e Oltre</tspan></text>
+  </g>
+</svg>
