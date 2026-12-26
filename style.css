@@ -134,7 +134,6 @@ footer {
 .flex {
 	display: flex;
 	justify-content: center;
-
 }
 
 .button {
@@ -148,4 +147,8 @@ footer {
 	&:hover {
 		box-shadow: none;
 	}
+}
+
+.center {
+	text-align: center;
 }
